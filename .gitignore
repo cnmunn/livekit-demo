@@ -1,0 +1,17 @@
+.env
+web/.env.local
+PLAN.md
+
+.venv/
+.python-version
+__pycache__/
+*.py[cod]
+*.log
+*.swp
+
+.DS_Store
+
+.pnpm-store/
+web/node_modules/
+web/.next/
+web/tsconfig.tsbuildinfo
